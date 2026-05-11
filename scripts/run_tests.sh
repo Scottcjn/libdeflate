@@ -134,7 +134,7 @@ build_and_run_tests()
 	# different combinations of CPU features disabled.  This is needed to
 	# test all variants of dynamically-dispatched code.
 	#
-	# For now, we aren't super exhausive in which combinations of features
+	# For now, we aren't super exhaustive in which combinations of features
 	# we test disabling.  We just disable the features roughly in order from
 	# newest to oldest for each architecture, cumulatively.  In practice,
 	# that's good enough to cover all the code.

@@ -825,7 +825,7 @@ build_decode_table(u32 decode_table[],
 		 * offset codes.  There's no convincing reason to add a special
 		 * case for the precode here.
 		 *
-		 * Second, we just map each allowed incompete code to a complete
+		 * Second, we just map each allowed incomplete code to a complete
 		 * code with only real symbols.  To do this, we choose a symbol,
 		 * either the used symbol (for codes with 1 codeword) or an
 		 * arbitrary symbol (for empty codes), and give it both
